@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coffee Roast - Speciality third-wave coffee roaster and cafe delivery. Order espresso, cold brew, and fresh pastries straight to your door.">
+  <title>Coffee Roast | Speciality Coffee Delivery</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       CSS State Toggles (Hidden Checkboxes)
+       ========================================================================== -->
+  <input type="checkbox" id="menu-toggle" class="state-toggle">
+  <input type="checkbox" id="cart-toggle" class="state-toggle">
+  <input type="checkbox" id="success-toggle" class="state-toggle">
+
+  <!-- Radio controllers for CSS-only filtering (must be siblings of container to select descendants) -->
+  <input type="radio" name="category-filter" id="filter-all" class="state-toggle" checked>
+  <input type="radio" name="category-filter" id="filter-espresso" class="state-toggle">
+  <input type="radio" name="category-filter" id="filter-brew" class="state-toggle">
+  <input type="radio" name="category-filter" id="filter-pastries" class="state-toggle">
+
+  <!-- ==========================================================================
+       Header & Navigation
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      
+      <!-- Hamburger Menu Button for Mobile -->
+      <label for="menu-toggle" class="menu-btn-trigger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Logo -->
+      <a href="#" class="logo">Coffee Roast</a>
+
+      <!-- Nav Links -->
+      <nav class="nav-menu">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#menu-section" class="nav-link">Menu</a>
+        <a href="#about-section" class="nav-link">About Us</a>
+        <a href="#footer-section" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Actions (Cart Button) -->
+      <div class="header-actions">
+        <!-- Trigger cart drawer opening via checkbox label -->
+        <label for="cart-toggle" class="cart-btn-trigger">
+          Cart
+          <span class="cart-count-badge">2</span>
+        </label>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Hero Section
+       ========================================================================== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <div class="hero-content">
+          <span class="hero-tagline">Third-Wave Roaster & Cafe</span>
+          <h1 class="hero-title">Roasted to Perfection.</h1>
+          <p class="hero-description">
+            Experience specialty-grade single-origin coffees and fresh artisanal pastries, sourced sustainably and roasted in-house daily. Delivered straight to your doorstep.
+          </p>
+          <!-- Sole Primary/Accent Button on Hero Screen -->
+          <a href="#menu-section" class="btn btn-primary">Start Your Order</a>
+        </div>
+
+        <div class="hero-image-container">
+          <img src="assets/hero_coffee.png" alt="Specialty pour-over coffee brewing setup on a neutral table" class="hero-image">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Menu Section with CSS-only filtering
+       ========================================================================== -->
+  <section id="menu-section" class="menu-section">
+    
+    <!-- We wrap in container -->
+    <div class="container">
+      
+      <div class="section-header">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">Select from our signature roasts, brew bar, and pastry kitchen</p>
+      </div>
+
+      <!-- Filter Selection Chips -->
+      <div class="filter-container">
+        <div class="filter-chips">
+          <label for="filter-all" class="filter-chip">All Items</label>
+          <label for="filter-espresso" class="filter-chip">Espresso Bar</label>
+          <label for="filter-brew" class="filter-chip">Slow Bar</label>
+          <label for="filter-pastries" class="filter-chip">Fresh Pastries</label>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid">
+        
+        <!-- Card 1: Espresso -->
+        <article class="menu-card category-espresso">
+          <div class="card-img-wrapper">
+            <img src="assets/espresso.png" alt="Double shot espresso with rich crema" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Espresso Bar</span>
+            <h3 class="card-title">House Espresso</h3>
+            <p class="card-desc">Rich double-shot espresso with a balanced profile of dark cacao, citrus undertones, and velvet crema.</p>
+            <div class="card-footer">
+              <span class="card-price">$3.50</span>
+              <!-- Styled secondary button to keep Tertiary reserved as single accent per view -->
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Espresso -->
+        <article class="menu-card category-espresso">
+          <div class="card-img-wrapper">
+            <img src="assets/espresso.png" alt="Classic Cappuccino with milk microfoam" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Espresso Bar</span>
+            <h3 class="card-title">Classic Cappuccino</h3>
+            <p class="card-desc">Equal parts rich house espresso, velvety steamed milk, and light microfoam, dusted with organic cocoa powder.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.50</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Espresso -->
+        <article class="menu-card category-espresso">
+          <div class="card-img-wrapper">
+            <img src="assets/espresso.png" alt="Cortado coffee in glass cup" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Espresso Bar</span>
+            <h3 class="card-title">Spanish Cortado</h3>
+            <p class="card-desc">A double shot of espresso cut with an equal amount of warm milk to reduce acidity and create a smooth finish.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.00</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Brew -->
+        <article class="menu-card category-brew">
+          <div class="card-img-wrapper">
+            <img src="assets/hero_coffee.png" alt="Ethiopian pour over coffee" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Slow Bar</span>
+            <h3 class="card-title">Ethiopian Yirgacheffe</h3>
+            <p class="card-desc">Single-origin pour-over displaying bright floral aromas, lemon-rind acidity, and a crisp, clean black tea finish.</p>
+            <div class="card-footer">
+              <span class="card-price">$5.50</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Brew -->
+        <article class="menu-card category-brew">
+          <div class="card-img-wrapper">
+            <img src="assets/hero_coffee.png" alt="Glass bottle of cold brew coffee" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Slow Bar</span>
+            <h3 class="card-title">18h Cold Brew</h3>
+            <p class="card-desc">Slow-steeped in cold spring water for 18 hours. Extraordinarily smooth, low in acidity, with bold chocolatey notes.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.75</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Pastries -->
+        <article class="menu-card category-pastries">
+          <div class="card-img-wrapper">
+            <img src="assets/croissant.png" alt="Flaky butter croissant" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Fresh Pastries</span>
+            <h3 class="card-title">Butter Croissant</h3>
+            <p class="card-desc">Flaky, golden, and multi-layered traditional French pastry, baked fresh in house using premium organic butter.</p>
+            <div class="card-footer">
+              <span class="card-price">$3.75</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7: Pastries -->
+        <article class="menu-card category-pastries">
+          <div class="card-img-wrapper">
+            <img src="assets/croissant.png" alt="Cinnamon roll pastry" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Fresh Pastries</span>
+            <h3 class="card-title">Cinnamon Swirl</h3>
+            <p class="card-desc">Warm, soft cinnamon roll loaded with organic cinnamon and topped with a delicate espresso cream cheese glaze.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.25</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8: Pastries -->
+        <article class="menu-card category-pastries">
+          <div class="card-img-wrapper">
+            <img src="assets/croissant.png" alt="Avocado Toast on sourdough bread" class="card-img">
+          </div>
+          <div class="card-content">
+            <span class="card-tag">Fresh Pastries</span>
+            <h3 class="card-title">Sourdough Avocado Toast</h3>
+            <p class="card-desc">Toasted rustic sourdough topped with smashed Haas avocados, heirloom cherry tomatoes, radish, and microgreens.</p>
+            <div class="card-footer">
+              <span class="card-price">$7.50</span>
+              <label for="cart-toggle" class="btn btn-secondary">Add to Order</label>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       About Section (To satisfy negative space, flat styling guidelines)
+       ========================================================================== -->
+  <section id="about-section" class="menu-section" style="background-color: var(--color-surface);">
+    <div class="container" style="max-width: 800px; text-align: center;">
+      <span class="hero-tagline">Our Philosophy</span>
+      <h2 class="section-title" style="margin-bottom: var(--spacing-md);">Ethically Sourced. Expertly Roasted.</h2>
+      <p class="hero-description" style="margin: 0 auto var(--spacing-lg) auto;">
+        We partner directly with smallholder coffee farmers around the globe, ensuring fair wages and sustainable farming practices. Each lot is small-batch roasted in our local espresso bar to unlock its singular, origin-driven flavor profile.
+      </p>
+      <div style="display: flex; justify-content: center; gap: var(--spacing-lg); flex-wrap: wrap;">
+        <div>
+          <h4 style="font-family: var(--font-body); font-size: 1.8rem; color: var(--color-primary);">100%</h4>
+          <span class="hero-tagline" style="font-size: 0.65rem;">Direct Trade</span>
+        </div>
+        <div>
+          <h4 style="font-family: var(--font-body); font-size: 1.8rem; color: var(--color-primary);">86+</h4>
+          <span class="hero-tagline" style="font-size: 0.65rem;">SCA Cup Score</span>
+        </div>
+        <div>
+          <h4 style="font-family: var(--font-body); font-size: 1.8rem; color: var(--color-primary);">Daily</h4>
+          <span class="hero-tagline" style="font-size: 0.65rem;">Fresh Roasting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Shopping Cart Drawer Component
+       ========================================================================== -->
+  <!-- Dark overlay to close the cart drawer when clicked -->
+  <label for="cart-toggle" class="drawer-overlay"></label>
+
+  <aside class="cart-drawer">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Your Order</h2>
+      <!-- Label to toggle checkbox back to unchecked -->
+      <label for="cart-toggle" class="drawer-close-btn">&times;</label>
+    </div>
+
+    <div class="drawer-body">
+      
+      <!-- Cart Items -->
+      <div class="cart-items-list">
+        
+        <!-- Cart Item 1 -->
+        <div class="cart-item">
+          <img src="assets/espresso.png" alt="Classic Cappuccino" class="cart-item-img">
+          <div class="cart-item-details">
+            <div class="cart-item-header">
+              <span class="cart-item-name">Classic Cappuccino</span>
+              <span class="cart-item-price">$4.50</span>
+            </div>
+            <p class="cart-item-desc">Espresso Bar | Steamed milk</p>
+            <div class="cart-item-controls">
+              <div class="cart-item-qty">
+                <span class="qty-btn">-</span>
+                <span>1</span>
+                <span class="qty-btn">+</span>
+              </div>
+              <span class="cart-item-remove">Remove</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cart Item 2 -->
+        <div class="cart-item">
+          <img src="assets/croissant.png" alt="Butter Croissant" class="cart-item-img">
+          <div class="cart-item-details">
+            <div class="cart-item-header">
+              <span class="cart-item-name">Butter Croissant</span>
+              <span class="cart-item-price">$3.75</span>
+            </div>
+            <p class="cart-item-desc">Pastry Kitchen | Organic butter</p>
+            <div class="cart-item-controls">
+              <div class="cart-item-qty">
+                <span class="qty-btn">-</span>
+                <span>1</span>
+                <span class="qty-btn">+</span>
+              </div>
+              <span class="cart-item-remove">Remove</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Delivery Details Form -->
+      <div class="cart-delivery-section">
+        <span class="section-label">Delivery Details</span>
+        
+        <div class="form-group">
+          <label for="deliv-address">Delivery Address</label>
+          <input type="text" id="deliv-address" class="form-control" placeholder="123 Coffee Ave, Roastville" value="456 Kraft Paper Lane, Latte District">
+        </div>
+
+        <div class="form-group">
+          <label for="deliv-instructions">Instructions for Driver</label>
+          <input type="text" id="deliv-instructions" class="form-control" placeholder="Ring bell, leave on table..." value="Leave on the porch, ring doorbell once.">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Drawer Footer -->
+    <div class="drawer-footer">
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span>$8.25</span>
+        </div>
+        <div class="total-row">
+          <span>Delivery Fee</span>
+          <span>$2.00</span>
+        </div>
+        <div class="total-row grand-total">
+          <span>Total</span>
+          <span>$10.25</span>
+        </div>
+      </div>
+
+      <!-- Sole Checkout Action (Tertiary Button - Accent color is active here) -->
+      <label for="success-toggle" class="btn btn-checkout">Place Order</label>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       Checkout Success / Order Tracking Modal
+       ========================================================================== -->
+  <div class="modal-overlay">
+    <div class="success-modal">
+      <div class="success-icon">&#10003;</div>
+      <h2 class="success-title">Order Placed!</h2>
+      <p class="success-desc">Your fresh roast and goodies are being prepared. Track your delivery status below:</p>
+
+      <!-- Tracking Timeline -->
+      <div class="tracking-steps">
+        <div class="tracking-step done">
+          <span class="step-indicator">1</span>
+          <span>Order Confirmed</span>
+        </div>
+        <div class="tracking-step active">
+          <span class="step-indicator">2</span>
+          <span>Preparing Fresh Brews (5 min)</span>
+        </div>
+        <div class="tracking-step pending">
+          <span class="step-indicator">3</span>
+          <span>Out for Delivery</span>
+        </div>
+        <div class="tracking-step pending">
+          <span class="step-indicator">4</span>
+          <span>Delivered</span>
+        </div>
+      </div>
+
+      <!-- Dismiss Button: labels success-toggle checkbox to close overlay -->
+      <label for="success-toggle" class="btn btn-dismiss">Back to Coffee Roast</label>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer id="footer-section" class="site-footer">
+    <div class="container">
+      
+      <div class="footer-grid">
+        
+        <div class="footer-col">
+          <h3 class="logo" style="margin-bottom: var(--spacing-sm); font-size: 1.5rem;">Coffee Roast</h3>
+          <p>Third-wave roaster delivering exquisite cup profiles right to your door.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul class="footer-links">
+            <li>Mon - Fri: 7:00 AM - 6:00 PM</li>
+            <li>Sat - Sun: 8:00 AM - 5:00 PM</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Delivery Districts</h4>
+          <ul class="footer-links">
+            <li>Latte District</li>
+            <li>Espresso Heights</li>
+            <li>Pour-Over Valley</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Links</h4>
+          <ul class="footer-links">
+            <li><a href="#menu-section">Our Menu</a></li>
+            <li><a href="#about-section">Our Philosophy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Coffee Roast Roasters. All rights reserved.</p>
+        <p>Built with Pure HTML & CSS.</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
